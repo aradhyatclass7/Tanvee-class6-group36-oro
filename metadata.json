@@ -1,0 +1,6 @@
+{
+  "name": "Birds of Telangana",
+  "description": "A handcrafted nature field-guide introducing Class 6 students to the colourful birds, habitats, and conservation of Telangana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
